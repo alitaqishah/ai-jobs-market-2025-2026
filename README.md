@@ -1,4 +1,4 @@
-# 🤖 AI Jobs Market 2025–2026: EDA & Salary Prediction
+# AI Jobs Market 2025–2026: EDA & Salary Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
